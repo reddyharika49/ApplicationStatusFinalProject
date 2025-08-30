@@ -1,0 +1,129 @@
+.Concession_Info_Section_concessionsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 15px;
+  background-color: #fff;
+}
+.Concession_Info_Section_applyCoupon{
+  display: flex;
+  flex-direction: row;
+  gap: 9px;
+}
+.Concession_Info_Section_applyCouponLabel {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+.Concession_Info_Section_applyCouponLabelName{
+  color: #82808F;
+font-family: Inter;
+font-size: 14px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+
+}
+
+.Concession_Info_Section_line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, #bbb, transparent);
+  margin-left: 8px; /* space after text */
+}
+
+
+/* .Concession_Info_Section_applyCouponLabel label {
+  font-weight: 600;
+  font-size: 14px;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+} */
+
+.Concession_Info_Section_couponSection {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.Concession_Info_Section_couponSection input {
+  border-radius: 51px !important;
+  padding: 10px !important;
+}
+
+.Concession_Info_Section_applyBtn {
+  background-color: #8a6df1 !important;
+  text-transform: none;
+  border-radius: 51px !important;
+  box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.07);
+}
+
+.Concession_Info_Section_concessionsFields {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.Concession_Info_Section_concessionInput {
+  display: flex;
+  flex-direction: column;
+}
+
+.Concession_Info_Section_yesnoDropdownRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.Concession_Info_Section_yesnoSection {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.Concession_Info_Section_yesnoButtons {
+  display: flex;
+  gap: 15px;
+}
+
+.Concession_Info_Section_yesnoButtons button {
+  border-radius: 51px;
+}
+
+.Concession_Info_Section_dropdownSection {
+  flex: 1;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+}
+
+.Concession_Info_Section_proceedBtn {
+  display: flex;
+  justify-content: center;
+}
+
+.Concession_Info_Section_nextBtn {
+  color: #F6F8F9;
+  border: none;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 24px;
+  letter-spacing: -0.072px;
+  display: inline-flex;
+  padding: 8px 34px;
+  align-items: center;
+  gap: 4px;
+  transition: background-color 0.3s ease;
+  border-radius: 6px;
+  background-color: #3425FF;
+}
+
+.Concession_Info_Section_concessionError {
+  color: red;
+  font-size: 12px;
+  margin-top: 5px;
+}
